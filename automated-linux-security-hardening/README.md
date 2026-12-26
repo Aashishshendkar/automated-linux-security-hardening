@@ -73,6 +73,3 @@ After testing, add your own screenshots and real results:
 - SSH configuration validation output
 
 Do not claim performance percentages or business impact unless you measured them. This is a learning lab, not a production-certified security product.
-
-## License
-MIT. See `LICENSE`.
