@@ -15,6 +15,8 @@ sudo privileges
 Internet access only to install Ubuntu packages (no cloud account required)
 Repository layout
 automated-linux-security-hardening/
+
+
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -27,6 +29,8 @@ automated-linux-security-hardening/
 │   └── .gitkeep
 └── docs/
     └── TESTING.md
+
+    
 Quick start
 Review every script before running it.
 Make scripts executable:
